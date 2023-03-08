@@ -1,0 +1,3 @@
+# XJSX: Expressed JavaScript XHTML
+
+XJSX is an open-source framework that combines the power of JavaScript and XHTML to create dynamic web pages. Its syntax is designed to be familiar to developers who are already proficient in JavaScript, making it easy to learn and use. With XJSX, developers can use a range of powerful keywords to create dynamic content, including if/else statements, for-each loops, and JSON parsing. Additionally, XJSX provides a number of convenient features for manipulating and displaying HTML elements, including printing, using templates, and triggering events. Overall, XJSX is a powerful tool for creating dynamic, responsive web pages that are easy to develop and maintain.
